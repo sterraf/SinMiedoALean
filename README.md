@@ -42,7 +42,7 @@ una recepción con los brazos abiertos.
 - [Cortísimo tutorial con ejemplos
   elementales](https://github.com/madvorak/read-lean#how-to-read-lean) de cómo
   leer Lean.
-- La discusión general de asistententes de prueba en la Sección 4 de [este paper](https://arxiv.org/abs/2404.11638)
+- La discusión general de asistentes de prueba en la Sección 4 de [este paper](https://arxiv.org/abs/2404.11638)
   y una revisión muy a vuelo de pájaro de la formalización de los resultados en
   el Apéndice B.
 - [Web](https://leanprover-community.github.io/) de la matemática en Lean.
